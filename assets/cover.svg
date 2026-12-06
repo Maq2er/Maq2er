@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-labelledby="title">
+  <title id="title">Maq2er</title>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#171a27"/>
+      <stop offset="1" stop-color="#0e111a"/>
+    </linearGradient>
+    <radialGradient id="ambient" cx="75%" cy="50%" r="52%">
+      <stop stop-color="#6345b0" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#6345b0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="grid-fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".62" stop-color="white" stop-opacity=".62"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#9294bb" stroke-opacity=".17"/>
+    </pattern>
+    <mask id="grid-mask"><rect x="365" y="1" width="594" height="278" fill="url(#grid-fade)"/></mask>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="278" rx="19"/></clipPath>
+    <style>
+      @media (prefers-reduced-motion: reduce) { .signal { display: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="280" fill="url(#surface)"/>
+    <rect width="960" height="280" fill="url(#ambient)"/>
+    <rect width="960" height="280" fill="url(#grid)" mask="url(#grid-mask)"/>
+
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+      <path d="M442 210H497L571 136H646L721 61H900" stroke="#7e68ab"/>
+      <path d="M475 246H567L647 166H722L793 95H900" stroke="#ae94ef"/>
+      <path d="M516 262H660L723 199H797L866 130H900" stroke="#657594"/>
+      <path d="M555 60H600L640 100H671" stroke="#4d526e"/>
+      <path d="M787 228H835L879 184H900" stroke="#4d526e"/>
+    </g>
+
+    <g fill="#111522" stroke-width="1.5">
+      <circle cx="442" cy="210" r="3" stroke="#7e68ab"/>
+      <circle cx="475" cy="246" r="3" stroke="#ae94ef"/>
+      <circle cx="516" cy="262" r="3" stroke="#657594"/>
+      <circle cx="600" cy="60" r="3" stroke="#4d526e"/>
+      <circle cx="787" cy="228" r="3" stroke="#4d526e"/>
+      <rect x="896" y="57" width="8" height="8" rx="2" stroke="#a08bcc"/>
+      <rect x="896" y="91" width="8" height="8" rx="2" stroke="#cab6ff"/>
+      <rect x="896" y="126" width="8" height="8" rx="2" stroke="#7b8cae"/>
+      <rect x="896" y="180" width="8" height="8" rx="2" stroke="#4d526e"/>
+    </g>
+
+    <g class="signal">
+      <circle r="10" fill="#c9aaff" opacity=".21"/>
+      <circle r="4" fill="#ebdfff"/>
+      <animateMotion dur="7.2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.77;1" calcMode="linear" path="M475 246H567L647 166H722L793 95H900"/>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.1;.64;.82;1" dur="7.2s" repeatCount="indefinite"/>
+    </g>
+    <g class="signal">
+      <circle r="7" fill="#a5c2ff" opacity=".17"/>
+      <circle r="2.8" fill="#bbd0ff"/>
+      <animateMotion dur="9s" begin="-3s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.78;1" calcMode="linear" path="M516 262H660L723 199H797L866 130H900"/>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.1;.65;.83;1" dur="9s" begin="-3s" repeatCount="indefinite"/>
+    </g>
+
+    <text x="58" y="155" font-family="system-ui, -apple-system, 'DejaVu Sans', sans-serif" font-size="95" font-weight="750" letter-spacing="-5" fill="#f2effb">Maq2er</text>
+    <text x="63" y="202" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="17" letter-spacing="2" fill="#c7b6ee">WEB / AUTOMATION</text>
+  </g>
+  <rect x="1" y="1" width="958" height="278" rx="19" fill="none" stroke="#423752"/>
+</svg>
